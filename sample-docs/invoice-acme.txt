@@ -1,0 +1,13 @@
+Acme Industrial Supplies Pvt Ltd
+Invoice Number: INV-2026-1042
+Date: Nov 12, 2026
+Due Date: Dec 12, 2026
+Currency: INR
+
+Bill To: Meridian Foods Ltd, Bengaluru
+
+Hydraulic pump assembly | 2 x ₹18,500.00 = ₹37,000.00
+Seal kit (NBR) | 10 x ₹450.00 = ₹4,500.00
+Freight charges | 1 x ₹1,200.00 = ₹1,200.00
+
+Total due: ₹42,700.00
