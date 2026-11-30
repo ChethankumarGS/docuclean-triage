@@ -1,0 +1,10 @@
+Globex Corporation
+Invoice #G-33981
+Issued: 11/05/2026
+Currency: USD
+
+Consulting services (November) | 12 x $140.00 = $1,680.00
+Cloud hosting pass-through | 1 x $312.75 = $312.75
+
+Total: $1,992.75
+Payment due: 12/05/2026
